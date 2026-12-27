@@ -3,7 +3,8 @@ America now grows more corn than the whole world did in 1977. It has been the bi
 ## What stands out
 
 - **America grew 378 million tonnes in 2024.** The world grew 372 million in 1977.
-- **It gets three times as much from its land as in 1961:** 11 tonnes a hectare, against 4.
+- **America grows four times as much corn as in 1961** on less than half as much land again.
+- **America's corn harvest halved in a single year, 1983.**
 - **China is catching up.** It grew a fifth as much as America in 1961 and more than three quarters as much in 2024.
 - **Brazil's harvest is three and a half times what it was in 2000:** 115 million tonnes.
 - **A field in America gives more than five times as much corn as one in Nigeria.**

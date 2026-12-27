@@ -4,7 +4,7 @@ url: https://datahub.io/core/corn-production
 image: chart.png
 alt: Line chart of corn harvested in the United States, China and Brazil, 1961 to 2024. The United States leads throughout, with 378 million tonnes in 2024, China 295 million and Brazil 115 million. Source, FAO.
 utm_campaign: corn_production
-factcheck: PENDING
+factcheck: independent agent, 27 December 2026
 ---
 
 # Promotion pack: corn-production
